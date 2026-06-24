@@ -186,14 +186,3 @@ Resource Group deployment can be automated using:
 Automation ensures repeatable and consistent deployments across environments.
 
 ---
-
-## Repository Structure
-
-/
-├── README.md
-├── screenshots/
-├── terraform/ (optional)
-├── bicep/ (optional)
-└── documentation/
-
-This repository serves as a demonstration of Azure resource organization, governance, RBAC, tagging, and lifecycle management best practices.
